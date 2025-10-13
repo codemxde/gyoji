@@ -26,9 +26,13 @@ This pattern needs to be cut down from the root
 One fine day, as I was sitting at my desk in office, I stumbled across a video on YouTube. <br />
 The video spoke on **Gyoji**, a famous zen practice
 
+<p><br /></p>
+
 > Gyoji means continuous practice without gaps
 > <br />
 > It embarks on the spirit of setting a routine, with specific set of tasks repeated everyday. <br />
+
+<p><br /></p>
 
 No change, or variations. Once finalized, they are set in stone, untill the desired goal is achieved <br />
 
