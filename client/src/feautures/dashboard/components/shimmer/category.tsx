@@ -1,0 +1,3 @@
+const CategoryShimmer = () => {
+  return;
+};
