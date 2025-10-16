@@ -157,7 +157,12 @@ const Dashboard = () => {
           <h2 className="border-t flex justify-center items-center gap-x-2 font-mono">
             {currentProject ? <p>{currentProject.name.toUpperCase()}</p> : <Spinner />}
             <IoIosArrowForward />
-            <p>{allCategory ? "All" : currentCategory?.name.toUpperCase()}</p>
+            <p
+              className="bg-slate-100 p-2 pl-3.5 pr-3.5
+            "
+            >
+              {allCategory ? "All" : currentCategory?.name.toUpperCase()}
+            </p>
           </h2>
         </header>
 
@@ -166,7 +171,10 @@ const Dashboard = () => {
           {/* Always there by default */}
           <div
             // onClick={() => handleSelectCategory({ projectID: currentProject.id })}
-            onClick={() => setAllCateogory(true)}
+            onClick={() => {
+              setAllCateogory(true);
+              setCurrentCategory(null);
+            }}
             className={`font-mono min-w-[80%] max-w-full h-[55px] border ${
               allCategory ? "bg-amber-200/70" : "bg-amber-200"
             }  hover:bg-slate-50/70 hover:cursor-pointer rounded-xl flex justify-center items-center`}
