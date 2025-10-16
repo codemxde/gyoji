@@ -176,7 +176,7 @@ const Dashboard = () => {
               setCurrentCategory(null);
             }}
             className={`font-mono min-w-[80%] max-w-full h-[55px] border ${
-              allCategory ? "bg-amber-200/70" : "bg-amber-200"
+              allCategory ? "bg-slate-100" : "bg-amber-200"
             }  hover:bg-slate-50/70 hover:cursor-pointer rounded-xl flex justify-center items-center`}
           >
             ALL
@@ -194,7 +194,7 @@ const Dashboard = () => {
                     onClick={() => handleSelectCategory(category, false)}
                     className={`font-mono min-w-[80%] max-w-full h-[55px] border ${
                       category.id === currentCategory?.id
-                        ? "bg-amber-200/70"
+                        ? "bg-slate-100"
                         : "bg-amber-200"
                     }  text-black hover:bg-slate-100 hover:cursor-pointer rounded-xl flex justify-center items-center relative group`}
                   >
